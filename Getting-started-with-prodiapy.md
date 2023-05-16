@@ -1,5 +1,3 @@
-# Introduction
-
 ## Description
 
 prodiapy is a module that makes usage of [Prodia Stable Diffusion API](https://docs.prodia.com/reference/getting-started) easier with Python
